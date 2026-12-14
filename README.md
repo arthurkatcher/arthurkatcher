@@ -1,7 +1,7 @@
 ## About me
 
 <div align="center">
-<a href="https://trykubi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. Third-time founder, building Kubi, computers in the cloud for AI agents. Before: co-founder and CTO of Qoris, founder of SalesGet (acquired). 6,465 contributions in the last year" /></picture></a>
+<a href="https://trykubi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. Third-time founder, building Kubi, computers in the cloud for AI agents. Before: CTO of Qoris, founder of SalesGet (acquired). 6,465 contributions in the last year" /></picture></a>
 </div>
 
 ## Companies
@@ -32,7 +32,7 @@
 ## Professional Journey
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="96%" alt="Career: freelance 2021, AI 2023, SalesGet 2024, acquired 2025, Qoris CTO 2025, co-founder and technical advisor, founded Kubi 2026" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="96%" alt="Career: freelance 2021, AI 2023, SalesGet 2024, acquired 2025, Qoris CTO 2025, founded Kubi 2026" /></picture>
 </div>
 
 ## Stack
