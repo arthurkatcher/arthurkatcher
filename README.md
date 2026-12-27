@@ -17,7 +17,6 @@
 <a href="https://github.com/arthurkatcher/posthog-ai-traffic"><img src="assets/posthog-ai-traffic.svg" width="96%" alt="posthog-ai-traffic: see which AI assistants read your site in PostHog" /></a><br/>
 <a href="https://github.com/arthurkatcher/jev-click-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jev-click-bench-dark.svg"><img src="assets/jev-click-bench-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/arthurkatcher/desktop-use"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/desktop-use-dark.svg"><img src="assets/desktop-use-light.svg" width="47%" /></picture></a>
-<a href="https://github.com/qoris-ai/knox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/knox-dark.svg"><img src="assets/knox-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/arthurkatcher/grok-delegate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grok-delegate-dark.svg"><img src="assets/grok-delegate-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/arthurkatcher/track-load"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-load-dark.svg"><img src="assets/track-load-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/arthurkatcher/agentparts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agentparts-dark.svg"><img src="assets/agentparts-light.svg" width="47%" /></picture></a>
@@ -53,12 +52,6 @@
 
 ```bash
 npm install computesdk
-```
-
-<a href="https://github.com/qoris-ai/knox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/try-row-knox-head-dark.svg"><img src="assets/try-row-knox-head-light.svg" width="100%" alt="Knox: guards every Claude Code session" /></picture></a>
-
-```bash
-claude plugin marketplace add qoris-ai/qoris-marketplace && claude plugin install knox@qoris
 ```
 
 <a href="https://github.com/arthurkatcher/google-maps-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/try-row-gmaps-head-dark.svg"><img src="assets/try-row-gmaps-head-light.svg" width="100%" alt="gmaps-mcp: Google Maps for any MCP client" /></picture></a>
