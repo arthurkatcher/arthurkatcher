@@ -1,20 +1,20 @@
 ## About me
 
 <div align="center">
-<a href="https://trykubi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. Third-time founder, building Kubi, computers in the cloud for AI agents. Before: CTO of Qoris, founder of SalesGet (acquired). 6,040 contributions in the last year" /></picture></a>
+<a href="https://www.computesdk.com/benchmarks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. I work on growth at ComputeSDK. I compare sandbox providers to help developers decide where to run their code. Previously CTO at Qoris and founder of SalesGet (acquired). 6,040 contributions in the last year" /></picture></a>
 </div>
 
 ## Companies
 
 <div align="center">
-<a href="https://trykubi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kubi-dark.svg"><img src="assets/kubi-light.svg" width="96%" /></picture></a>
+<a href="https://www.computesdk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/computesdk-dark.svg"><img src="assets/computesdk-light.svg" width="96%" alt="Growth at ComputeSDK. Run code across sandbox providers with one SDK." /></picture></a>
 <a href="https://qoris.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qoris-dark.svg"><img src="assets/qoris-light.svg" width="96%" /></picture></a>
 </div>
 
 ## Open Source
 
 <div align="center">
-<a href="https://github.com/trykubi/kubi-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kubi-sdk-dark.svg"><img src="assets/kubi-sdk-light.svg" width="96%" alt="kubi-sdk: TypeScript SDK for Kubi" /></picture></a><br/>
+<a href="https://github.com/arthurkatcher/posthog-ai-traffic"><img src="assets/posthog-ai-traffic.svg" width="96%" alt="posthog-ai-traffic: see which AI assistants read your site in PostHog" /></a><br/>
 <a href="https://github.com/arthurkatcher/jev-click-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jev-click-bench-dark.svg"><img src="assets/jev-click-bench-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/arthurkatcher/desktop-use"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/desktop-use-dark.svg"><img src="assets/desktop-use-light.svg" width="47%" /></picture></a>
 <a href="https://github.com/qoris-ai/knox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/knox-dark.svg"><img src="assets/knox-light.svg" width="47%" /></picture></a>
@@ -32,7 +32,7 @@
 ## Professional Journey
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="96%" alt="Career: freelance 2021, AI 2023, SalesGet 2024, acquired 2025, Qoris CTO 2025, founded Kubi 2026" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="96%" alt="Career: freelance 2021, AI 2023, SalesGet 2024, acquired 2025, Qoris CTO 2025, founded Kubi 2026, now growth at ComputeSDK" /></picture>
 </div>
 
 ## Stack
@@ -49,10 +49,10 @@
 
 ## Try something
 
-<a href="https://github.com/trykubi/kubi-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/try-row-kubi-head-dark.svg"><img src="assets/try-row-kubi-head-light.svg" width="100%" alt="Kubi: a desktop of its own for your agent" /></picture></a>
+<a href="https://github.com/computesdk/computesdk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/try-row-computesdk-head-dark.svg"><img src="assets/try-row-computesdk-head-light.svg" width="100%" alt="ComputeSDK: run code in a sandbox on the provider you choose" /></picture></a>
 
 ```bash
-npm install @trykubi/sdk
+npm install computesdk
 ```
 
 <a href="https://github.com/qoris-ai/knox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/try-row-knox-head-dark.svg"><img src="assets/try-row-knox-head-light.svg" width="100%" alt="Knox: guards every Claude Code session" /></picture></a>
@@ -71,6 +71,6 @@ uvx gmaps-mcp
 
 <div align="center">
 
-<a href="https://arthurkatcher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-web-dark.svg"><img src="assets/link-web-light.svg" height="17" align="center" /></picture></a> &nbsp;&nbsp; <a href="https://trykubi.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-kubi-dark.svg"><img src="assets/link-kubi-light.svg" height="17" align="center" /></picture></a> &nbsp;&nbsp; <a href="https://x.com/arthurkatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" height="17" align="center" /></picture></a> &nbsp;&nbsp; <a href="https://qoris.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-qoris-dark.svg"><img src="assets/link-qoris-light.svg" height="17" align="center" /></picture></a>
+<a href="https://arthurkatcher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-web-dark.svg"><img src="assets/link-web-light.svg" height="17" align="center" alt="arthurkatcher.com" /></picture></a> &nbsp;&nbsp; <a href="https://www.computesdk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-computesdk-dark.svg"><img src="assets/link-computesdk-light.svg" height="17" align="center" alt="computesdk.com" /></picture></a> &nbsp;&nbsp; <a href="https://x.com/arthurkatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" height="17" align="center" /></picture></a> &nbsp;&nbsp; <a href="https://qoris.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-qoris-dark.svg"><img src="assets/link-qoris-light.svg" height="17" align="center" /></picture></a>
 
 </div>
