@@ -1,7 +1,7 @@
 ## About me
 
 <div align="center">
-<a href="https://www.computesdk.com/benchmarks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. I work on growth at ComputeSDK. I compare sandbox providers to help developers decide where to run their code. Previously CTO at Qoris and founder of SalesGet (acquired). 6,040 contributions in the last year" /></picture></a>
+<a href="https://www.computesdk.com/benchmarks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="96%" alt="Hey, I'm Arthur. I work on growth at ComputeSDK. I compare sandbox providers to help developers decide where to run their code. Previously CTO at Qoris and founder of SalesGet (acquired). 6,029 contributions in the last year" /></picture></a>
 </div>
 
 ## Companies
